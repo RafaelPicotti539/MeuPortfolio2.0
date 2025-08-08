@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+:root {
+    --cor-principal: #ff0000;
+    --cor-secundaria: #ff9100;
+    --cor-destaque: #ffae00;
+}
+
+body {
+    font-family: 'Jersey 25', sans-serif;
+    color: var(--cor-principal);
+    background-image: url(imagens/stardew-valley-1920-x-1080-background-4rj2zs4kg2dr7yu3.png);
+}
+
+h1, h2, h5 {
+    color: var(--cor-secundaria);
+    font-weight: 1500;
+}
+
+.lead, .btn-link {
+    color: var(--cor-destaque);
+    font-weight: 1500;
+}
+
+a, .btn-link:hover {
+    color: var(--cor-principal)
+}
+
+a:hover{
+    color: var(--cor-destaque);
+}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Meu portfólio</title>
+</head>
+
+<body>
+    <header class="container text-center">
+        <img src="imagens/Avatar-perfil.jpeg" alt="avatar do Rafael" class="rounded-circle" width="150" height="150"
+            srcset="">
+        <p class="lead">Sou o Rafael</p>
+        <h1>Eu estudo Programação</h1>
+        <p>Sou estudante de programação na Alura. Sei programar usando HTML, CSS, JavaScript e também blocos no Scratch. Veja os projetos
+            que já desenvolvi!</p>
+        <p>Minhas habilidades</p>
+        <div>
+            <p class="badge bg-secondary">HTML</p>
+            <p class="badge bg-secondary">CSS</p>
+            <p class="badge bg-secondary">JavaScript</p>
+            <p class="badge bg-secondary">Scratch</p>
+        </div>
+    </header>
+    <main class="container mt-5">
+        <h2>Meus projetos</h2>
+        <div class="row">
+            <!-- Projeto 1 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="imagens/Ping Pong.JPG" class="card-img-top" alt="Imagem do projeto do Scratch">
+                    <div class="card-body">
+                        <h5 class="card-title">Jogos do Scratch: Ping Pong</h5>
+                        <p class="card-text">Este é um jogo de Ping Pong feito no Scratch, onde o jogador controla uma raquete para rebater a bola contra o adversário automatizado. O objetivo é marcar pontos evitando que a bola ultrapasse sua linha de fundo. Com controles simples e visual clássico, o jogo testa reflexos e coordenação do jogador.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal1">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Projeto 2 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="imagens/Nave da Agatha.JPG" class="card-img-top" alt="Imagem do projeto do Scratch">
+                    <div class="card-body">
+                        <h5 class="card-title">Jogos do Scratch: Nave Espacial</h5>
+                        <p class="card-text">Neste jogo de nave espacial feito no Scratch, o jogador controla uma nave que deve destruir naves inimigas enquanto coleta raios de energia para recarregar seus tiros. A cada nave destruída, o jogador ganha pontos. Com movimentação livre e recarga estratégica, o jogo combina ação e gerenciamento de recursos.
+</p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal2">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projeto 3 -->
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="imagens/Rifa da cesta de chocolates.JPG" class="card-img-top" alt="Imagem do projeto da rifa de chocolates ">
+                    <div class="card-body">
+                        <h5 class="card-title">Site: Rifa da cesta de chocolates</h5>
+                        <p class="card-text">Este site apresenta uma rifa de uma cesta recheada de chocolates artesanais, com número custando apenas R$5. Ele oferece uma interface simples, clara e acolhedora, permitindo que os interessados se cadastrem com nome e e-mail para participar do sorteio, que será realizado no dia 15/08/2025.
+                        </p>
+                        <button type="button" class="btn btn-link" data-bs-toggle="modal" data-bs-target="#modal3">Veja
+                            o projeto</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1 -->
+    <div class="modal" id="modal1" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Jogos do Scratch: Ping Pong</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O projeto é um jogo digital de Ping Pong desenvolvido na plataforma Scratch, projetado para um único jogador competir contra uma raquete controlada pela IA. O jogo utiliza sprites básicos: a bola, duas raquetes (uma para o jogador e outra para o adversário) e o fundo da quadra. A raquete do jogador é controlada pelo movimento do mouse ou pelas setas do teclado, enquanto a raquete do adversário se move automaticamente, seguindo a posição da bola com certa velocidade predefinida.</p>
+                    <p>A lógica de jogo é baseada em colisões entre a bola e as raquetes ou bordas da tela. Quando a bola encosta em uma raquete, ela altera seu ângulo de movimento, simulando o rebote. Se a bola ultrapassar a linha de fundo do jogador ou do adversário, um ponto é marcado para o lado oposto. A pontuação é exibida em tempo real na tela, usando variáveis de pontuação para cada jogador.</p>
+                    <p>O jogo começa ao clicar na bandeira verde e reinicia ao atingir uma pontuação limite ou com um botão de “jogar novamente”. Há sons de impacto e possíveis efeitos visuais quando a bola bate na raquete ou ao marcar ponto. A dificuldade pode aumentar gradualmente conforme o tempo passa, com a bola ficando mais rápida.</p>
+                    <p>O design é simples, focado na jogabilidade rápida e no desafio de manter a bola em jogo. Este projeto é um ótimo exemplo de como usar a lógica de movimento, detecção de colisão e variáveis no Scratch para criar um jogo interativo, funcional e divertido.</p>
+                    <img src="imagens/Ping Pong.JPG" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto do jogo de Ping Pong ">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://scratch.mit.edu/projects/1026483176">Ver projeto ao vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal 2 -->
+    <div class="modal" id="modal2" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Jogos do Scratch: Nave Espacial</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Este projeto de jogo no Scratch apresenta uma aventura espacial interativa, onde o jogador assume o controle de uma nave espacial com o objetivo de destruir naves inimigas em um ambiente repleto de desafios e ação contínua. A movimentação da nave é feita através do teclado, permitindo que o jogador se desloque para cima, baixo, esquerda e direita pela tela.
+                    </p>
+                    <p>Para atacar os inimigos, o jogador pode disparar tiros com um comando específico (por exemplo, barra de espaço). No entanto, cada tiro exige energia, que deve ser coletada no cenário em forma de raios de energia que aparecem aleatoriamente. Esses raios funcionam como recursos limitados, obrigando o jogador a se mover com agilidade e planejar seus ataques.</p>
+                    <p>As naves oponentes surgem continuamente ou em ondas, cruzando o cenário com movimentos que podem variar (reta, zigue-zague, perseguição). Cada vez que o jogador consegue atingir e destruir uma nave inimiga, ele acumula pontos, registrados por uma variável de pontuação visível na tela.</p>
+                    <p>O jogo traz também um sistema de colisão, onde se a nave do jogador colide com um inimigo ou é atingida por algum projétil (se houver essa mecânica), ele pode perder vida ou o jogo pode terminar, dependendo da regra implementada.
+
+O design visual pode incluir um fundo espacial animado, efeitos sonoros para disparos, explosões e coleta de energia, além de animações nas destruições das naves. O jogador é incentivado a manter o equilíbrio entre atacar, se movimentar e recarregar, o que traz um elemento estratégico ao gameplay.
+
+Esse jogo é um ótimo exemplo de como combinar eventos aleatórios, controle de recursos, pontuação e interatividade dinâmica dentro do Scratch, criando uma experiência divertida, envolvente e com bom ritmo de ação.
+                    </p>
+                    <img src="imagens/Nave da Agatha.JPG" class="img-fluid w-100"
+                        alt="Imagem representativa do projeto de um jogo de nave Espacial">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://scratch.mit.edu/projects/925764133">Ver projeto ao
+                        vivo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="modal" id="modal3" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Site: Rifa da cesta de chocolates</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p>O site “Rifa da Cesta de Chocolates” é uma página web desenvolvida para divulgar e organizar a participação em uma rifa com premiação de uma cesta de chocolates artesanais. Com um visual aconchegante e uma paleta de cores em tons de marrom claro e escuro (remetendo ao chocolate), o site proporciona uma experiência amigável para o usuário.</p>
+                    <p>A seção principal apresenta um título chamativo no topo da página, seguido por um menu de navegação com as opções "Sobre" e "Contato". Abaixo, encontra-se o bloco “Sobre a Rifa”, que explica brevemente o funcionamento da ação: cada número custa R$5 e o sorteio será realizado no dia 15/08/2025.</p>
+                    <p>Logo após, há um formulário intitulado “Quero Participar”, onde os visitantes podem inserir seu nome e e-mail para demonstrar interesse ou efetuar sua inscrição. O botão “Enviar” sugere a intenção de coletar os dados para posterior contato ou distribuição dos números da rifa.
+
+Ao final da página, o rodapé exibe a assinatura © 2025 Rafael e Beatriz, indicando os organizadores da rifa.
+
+Este site se destaca por sua simplicidade e objetividade, ideal para promover rifas de forma eficiente, com foco em acessibilidade, clareza na informação e visual agradável.
+
+</p>
+                    <img src="imagens/Rifa da cesta de chocolates.JPG" alt="Projeto 3" class="img-fluid w-100">
+                </div>
+                <div class="modal-footer">
+                    <a href="https://rafaelpicotti539.github.io/Rifa-da-Cesta-de-Chocolates/">Ver projeto ao vivo</a>
+                    <a href="https://github.com/RafaelPicotti539/Rifa-da-Cesta-de-Chocolates">Códigos do projeto</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="container py-5">
+        <h2>Entre em contato</h2>
+        <div>
+            <i class="bi bi-github"></i>
+            <a href="https://github.com/RafaelPicotti539/RafaelPicotti539">GitHub</a>
+        </div>
+        <p class="my-5 text-center">© Copyright 2025. Produzido por Rafael Picotti</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
